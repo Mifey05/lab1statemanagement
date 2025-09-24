@@ -1,3 +1,3 @@
-At a glance, the only noticable difference is that app state code executed after 22.4 seconds, 0.4 second faster than the ephemeral state code.
+At a glance, the only noticable difference is that app state code establish connection to chrome after 22.4 seconds, 0.4 second faster than the ephemeral state code.
 On the surface, ephemeral state only changes states locally and temporarily, requiring you to do some fancy mumbo jumbo to get any variable out of that state.
 Essentially, ephemeral state is tied to the widget's lifecycle, instead of app state being independent from any widget. i.e, the username you inputted won't go anywhere when you move to a different page in ephemeral state, while app state would stash that username somewhere that other pages can access. that's the simplest i can put it
